@@ -1,10 +1,10 @@
 <div align="center">
 
-# Xemu Manager
+# XEraBox
 
-**A game library and launcher for [xemu](https://xemu.app), the original Xbox emulator.**
+**A game library and launcher for [xemu](https://xemu.app) (Xbox) and [Xenia](https://github.com/xenia-canary/xenia-canary) (Xbox 360).**
 
-[Website](https://xemu-manager.github.io) · [Source code](https://github.com/xemu-manager/xemu-manager) · [Roadmap](https://github.com/xemu-manager/xemu-manager/blob/main/ROADMAP.md)
+[Website](https://xerabox.github.io) · [Source code](https://github.com/XEraBox/XEraBox) · [Roadmap](https://github.com/XEraBox/XEraBox/blob/main/ROADMAP.md)
 
 </div>
 
@@ -14,20 +14,20 @@
 
 | Project | Description | Platform | Status |
 |---|---|---|---|
-| [Xemu Manager](https://github.com/xemu-manager/xemu-manager) | Game library, one-click launch and per-game settings for xemu | Windows | Early development |
-| [Website](https://github.com/xemu-manager/xemu-manager.github.io) | Source of [xemu-manager.github.io](https://xemu-manager.github.io) | Web | Live |
+| [XEraBox](https://github.com/XEraBox/XEraBox) | Game library, one-click launch, Big Picture and settings for xemu and Xenia | Windows, macOS, Linux | Early development |
+| [Website](https://github.com/XEraBox/XEraBox.github.io) | Source of [xerabox.github.io](https://xerabox.github.io) | Web | Live |
 
 ## What it does
 
-- Keeps your Xbox games in one library, with box art, favorites and search
-- Starts any game in xemu with one click
-- Installs and updates xemu
-- Gives each game its own settings
+- Keeps your Xbox and Xbox 360 games in one library, with box art, favorites and search
+- Starts any game with one click, in xemu or Xenia, whichever it needs
+- Installs and updates both emulators
+- Settings for each console, and for single games
+- Big Picture: a full-screen mode for the couch, controlled with a pad
+- Syncs favorites, play time and covers between your PCs
 - Tracks how long you played
 
-Linux, Steam Deck and macOS are on the [roadmap](https://github.com/xemu-manager/xemu-manager/blob/main/ROADMAP.md).
-
-Built with C#, .NET 10 and .NET MAUI.
+Built with C#, .NET 10 and Avalonia, for Windows, macOS and Linux (x64 and ARM64).
 
 ---
 
@@ -35,4 +35,4 @@ Built with C#, .NET 10 and .NET MAUI.
 
 Our projects never include or download copyrighted Microsoft files (BIOS, boot ROM, firmware) or games. Dump these from hardware you own.
 
-Xemu Manager is an independent community project and is not affiliated with the xemu project or Microsoft.
+XEraBox is an independent community project and is not affiliated with the xemu or Xenia projects or Microsoft.
